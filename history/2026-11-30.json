@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-11-30 10:15",
+  "anchor": {
+    "value": 1.584,
+    "date": "2026-11-30",
+    "stale": false
+  },
+  "cards": {
+    "sh515450": {
+      "value": 4.46,
+      "date": "2026-11-27",
+      "stale": false,
+      "all": {
+        "pe1": 8.98,
+        "pe2": 8.17,
+        "dividend1": 4.46,
+        "dividend2": 4.73,
+        "date": "2026-11-27"
+      }
+    },
+    "sh515180": {
+      "value": 4.48,
+      "date": "2026-11-27",
+      "stale": false,
+      "all": {
+        "pe1": 9.48,
+        "pe2": 10.81,
+        "dividend1": 4.48,
+        "dividend2": 4.31,
+        "date": "2026-11-27"
+      }
+    },
+    "sz159209": {
+      "value": 15.25,
+      "date": "2026-11-27",
+      "stale": false,
+      "all": {
+        "pe1": 18.17,
+        "pe2": 15.25,
+        "dividend1": 3.84,
+        "dividend2": 4.36,
+        "date": "2026-11-27"
+      }
+    }
+  },
+  "macro": {
+    "gold_cny": {
+      "value": 784.26,
+      "date": "2026-11-26",
+      "stale": false
+    },
+    "gold_usd": {
+      "value": 3654.9,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "silver_usd": {
+      "value": 43.89,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "tips": {
+      "value": 2.73,
+      "date": "2026-11-25",
+      "stale": false
+    },
+    "usd_cny": {
+      "value": 6.707999999999999,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "jpy_cny": {
+      "value": 0.041934,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "gs_ratio": {
+      "value": 83.3,
+      "date": "2026-11-30",
+      "stale": false
+    }
+  },
+  "crypto": {
+    "btc_usd": {
+      "value": 59461.0,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "eth_usd": {
+      "value": 1654.13,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "ahr999": {
+      "value": 0.5381,
+      "date": "2026-10-09",
+      "stale": true
+    },
+    "susds_apy": {
+      "value": 3.8,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "sdai_apy": {
+      "value": 1.25,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "usdy_apy": {
+      "value": 3.75,
+      "date": "2026-11-30",
+      "stale": false
+    }
+  },
+  "im": {
+    "im_spot": {
+      "value": 6265.009,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "im_fut": {
+      "value": 6090.0,
+      "date": "2026-11-30",
+      "code": "IM2703",
+      "stale": false
+    },
+    "im_discount_ann": {
+      "value": 9.35,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "csi1000_pe": {
+      "value": 24.52,
+      "date": "2026-11-30",
+      "stale": false
+    },
+    "csi1000_pe_pct5": {
+      "value": 55.0,
+      "date": "2026-11-30",
+      "stale": false
+    }
+  }
+}
