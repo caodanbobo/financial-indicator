@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-04 02:19",
+  "generated_at": "2026-12-04 13:48",
   "anchor": {
-    "value": 1.5578,
-    "date": "2026-12-03",
+    "value": 1.558,
+    "date": "2026-12-04",
     "stale": false
   },
   "cards": {
     "sh515450": {
-      "value": 4.52,
-      "date": "2026-12-03",
+      "value": 4.48,
+      "date": "2026-12-04",
       "stale": false,
       "all": {
-        "pe1": 8.87,
-        "pe2": 8.09,
-        "dividend1": 4.52,
-        "dividend2": 4.79,
-        "date": "2026-12-03"
+        "pe1": 8.96,
+        "pe2": 8.13,
+        "dividend1": 4.48,
+        "dividend2": 4.77,
+        "date": "2026-12-04"
       }
     },
     "sh515180": {
-      "value": 4.45,
-      "date": "2026-12-03",
+      "value": 4.42,
+      "date": "2026-12-04",
       "stale": false,
       "all": {
-        "pe1": 9.38,
-        "pe2": 10.76,
-        "dividend1": 4.45,
-        "dividend2": 4.31,
-        "date": "2026-12-03"
+        "pe1": 9.43,
+        "pe2": 10.72,
+        "dividend1": 4.42,
+        "dividend2": 4.33,
+        "date": "2026-12-04"
       }
     },
     "sz159209": {
-      "value": 15.36,
-      "date": "2026-12-03",
+      "value": 15.26,
+      "date": "2026-12-04",
       "stale": false,
       "all": {
-        "pe1": 18.38,
-        "pe2": 15.36,
+        "pe1": 18.4,
+        "pe2": 15.26,
         "dividend1": 3.82,
-        "dividend2": 4.35,
-        "date": "2026-12-03"
+        "dividend2": 4.38,
+        "date": "2026-12-04"
       }
     }
   },
@@ -50,12 +50,12 @@
       "stale": false
     },
     "gold_usd": {
-      "value": 3724.7,
+      "value": 3708.44,
       "date": "2026-12-04",
       "stale": false
     },
     "silver_usd": {
-      "value": 45.39,
+      "value": 44.98,
       "date": "2026-12-04",
       "stale": false
     },
@@ -75,19 +75,19 @@
       "stale": false
     },
     "gs_ratio": {
-      "value": 82.1,
+      "value": 82.4,
       "date": "2026-12-04",
       "stale": false
     }
   },
   "crypto": {
     "btc_usd": {
-      "value": 52271.0,
+      "value": 52314.0,
       "date": "2026-12-04",
       "stale": false
     },
     "eth_usd": {
-      "value": 1599.26,
+      "value": 1586.09,
       "date": "2026-12-04",
       "stale": false
     },
@@ -114,29 +114,29 @@
   },
   "im": {
     "im_spot": {
-      "value": 6315.791,
-      "date": "2026-12-03",
+      "value": 6070.002,
+      "date": "2026-12-04",
       "stale": false
     },
     "im_fut": {
-      "value": 5953.4,
-      "date": "2026-12-03",
+      "value": 5678.0,
+      "date": "2026-12-04",
       "code": "IM2706",
       "stale": false
     },
     "im_discount_ann": {
-      "value": 10.63,
-      "date": "2026-12-03",
+      "value": 12.03,
+      "date": "2026-12-04",
       "stale": false
     },
     "csi1000_pe": {
-      "value": 24.71,
-      "date": "2026-12-03",
+      "value": 23.8,
+      "date": "2026-12-04",
       "stale": false
     },
     "csi1000_pe_pct5": {
-      "value": 59.0,
-      "date": "2026-12-03",
+      "value": 41.0,
+      "date": "2026-12-04",
       "stale": false
     }
   }
